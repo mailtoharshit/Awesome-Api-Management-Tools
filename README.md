@@ -202,6 +202,7 @@ This is starting point for you to know the options available to write your class
 - [MockBin](https://mockbin.com/): Generate mock HTTP endpoints.
 - [RequestBin](https://requestbin.com/): Inspect and debug webhook POST requests.
 - [httpbin](http://httpbin.org): Templated responses for testing various scenarios for HTTP requests.
+- [BestJSON](https://bestjson.com/): Format, validate and review syntax repairs for JSON response fixtures locally in the browser.
 
 ### Desktop 
 - [Json-Server](https://github.com/typicode/json-server) Full fake REST API with zero coding.
